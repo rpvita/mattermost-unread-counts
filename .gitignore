@@ -1,0 +1,14 @@
+# Build outputs
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Local editor / OS files
+.DS_Store
+*.swp
